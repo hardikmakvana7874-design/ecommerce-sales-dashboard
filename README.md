@@ -44,9 +44,11 @@ An end-to-end analysis of an Indian e-commerce dataset (about 1 million orders, 
 ## Key Insights
 - **Concentration risk:** Electronics (~59%) and Home & Kitchen (~22%) bring in about 81% of revenue.
 - **Festive spike:** October revenue is roughly double a normal month, so stock, staffing and ad spend need planning ahead of Sep-Oct.
-- **Payments:** UPI is the most used method (~38% of orders), COD is ~20%. COD orders deserve a look for return and cancel risk.
-- **Data note:** 2026 data ends in October, so the drop after October in the monthly chart is missing data, not a decline.
-
+- **Growth:** Jan-Sep 2026 revenue is about 16% above the same months of 2025, but October 2026 (~₹21.9 Cr) is about 8% below October 2025 (~₹23.9 Cr).
+- **Payments:** UPI is the most used method (~38% of orders). COD is ~20% of orders and its cancel rate is 9.2% against about 4.2% for other methods. Return rates are similar (~7%).
+- **Discounts drive losses:** 12.7% of Delivered orders sell below cost (about ₹3.8 Cr lost). Every one of them comes from a discount of 25% or more: at 40% discount, 82% of orders are below cost; at 50%, all are.
+- **Electronics loss:** Electronics accounts for about 63% of that loss (₹2.4 Cr).
+- **Prime customers** spend about ₹17.8K each against ₹14.9K for non-Prime.
 ## DAX Example
 ```dax
 Revenue =
